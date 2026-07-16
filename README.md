@@ -8,12 +8,12 @@ Mostly [n8n](https://n8n.io) + LLMs + a lot of careful plumbing. Freelance, UK-b
 
 ### Featured work
 
-**[n8n-automation-suite](https://github.com/YOUR_USERNAME/n8n-automation-suite)** — 11 production-pattern automations, each with its own README, a live test suite, and a screenshot. A lead never falls through; payments reconcile to the bank; ad spend gets audited daily.
+**[n8n-automation-suite](https://github.com/aizhigitovamir-code/n8n-automation-suite)** — 11 production-pattern automations, each with its own README, a live test suite, and a screenshot. A lead never falls through; payments reconcile to the bank; ad spend gets audited daily.
 > AI Receptionist · Database Reactivation (PECR-safe) · Payments → CRM → Meta CAPI attribution · Meta Ads Guardian · Speed-to-Lead · Onboarding Autopilot · Inbox Triage · a 46-node stateful Sales Machine · a Reporting Command Center that reports *banked* revenue, not platform-flattered ROAS.
 
-**🐝 [hive](https://github.com/YOUR_USERNAME/hive)** — a terminal multi-agent orchestrator: a top-model "queen" plans a goal into a task graph, a swarm of cheaper models runs it in parallel with real file/shell tools, and an adversarial verifier red-teams every result before it's accepted.
+**🐝 [hive](https://github.com/aizhigitovamir-code/hive)** — a terminal multi-agent orchestrator: a top-model "queen" plans a goal into a task graph, a swarm of cheaper models runs it in parallel with real file/shell tools, and an adversarial verifier red-teams every result before it's accepted.
 
-**[free-ai-stack](https://github.com/YOUR_USERNAME/free-ai-stack)** — a LiteLLM gateway that stacks a dozen free LLM tiers behind one endpoint and auto-rotates on rate limits. High-volume AI tooling at £0.
+**[free-ai-stack](https://github.com/aizhigitovamir-code/free-ai-stack)** — a LiteLLM gateway that stacks a dozen free LLM tiers behind one endpoint and auto-rotates on rate limits. High-volume AI tooling at £0.
 
 ---
 
