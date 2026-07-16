@@ -1,4 +1,4 @@
-# Amir Aizhigitov
+<img src="assets/banner.png" alt="Amir Aizhigitov — AI automation engineer" width="100%">
 
 **AI automation engineer.** I build the systems that catch every lead, follow up in seconds, reconcile the money, and report the truth — so a small business runs like it has an ops team it can't afford yet.
 
